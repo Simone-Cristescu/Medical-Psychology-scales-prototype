@@ -1,0 +1,272 @@
+[
+    {
+        "form_id": "form_1",
+        "form_name": "Chestionar combinat – Platformă psihologică universitară",
+        "questions": [
+            {
+                "question": "Nervozitate, neliniște sau stare de încordare",
+                "options_count": 4
+            },
+            {
+                "question": "Incapacitatea de a te opri din a-ți face griji",
+                "options_count": 4
+            },
+            {
+                "question": "Prea multe griji despre lucruri diferite",
+                "options_count": 4
+            },
+            {
+                "question": "Dificultăți de relaxare",
+                "options_count": 4
+            },
+            {
+                "question": "Neliniște atât de intensă încât e greu să stai pe loc",
+                "options_count": 4
+            },
+            {
+                "question": "Ușor iritabil",
+                "options_count": 4
+            },
+            {
+                "question": "Teama că se poate întâmpla ceva îngrozitor",
+                "options_count": 4
+            },
+            {
+                "question": "Lipsă de interes sau plăcere pentru activități",
+                "options_count": 4
+            },
+            {
+                "question": "Te-ai simțit deprimat(ă), trist(ă), lipsit(ă) de speranță",
+                "options_count": 4
+            },
+            {
+                "question": "Dificultăți de somn (insomnie sau somn excesiv)",
+                "options_count": 4
+            },
+            {
+                "question": "Oboseală sau lipsă de energie",
+                "options_count": 4
+            },
+            {
+                "question": "Lipsă de apetit sau mâncat excesiv",
+                "options_count": 4
+            },
+            {
+                "question": "Sentiment de eșec sau că ai dezamăgit pe cineva",
+                "options_count": 4
+            },
+            {
+                "question": "Dificultăți de concentrare",
+                "options_count": 4
+            },
+            {
+                "question": "Mișcări încetinite sau agitație fizică",
+                "options_count": 4
+            },
+            {
+                "question": "Gânduri că ar fi mai bine să nu mai fii",
+                "options_count": 4
+            },
+            {
+                "question": "Simt că sunt o persoană de valoare",
+                "options_count": 4
+            },
+            {
+                "question": "Cred că am o serie de calități bune",
+                "options_count": 4
+            },
+            {
+                "question": "Mă simt capabil(ă) să fac lucruri la fel de bine ca alții",
+                "options_count": 4
+            },
+            {
+                "question": "Am o atitudine pozitivă față de mine",
+                "options_count": 4
+            },
+            {
+                "question": "Mă respect pe mine însumi/însămi",
+                "options_count": 4
+            },
+            {
+                "question": "Simt că sunt o persoană inutilă",
+                "options_count": 4
+            },
+            {
+                "question": "Uneori cred că nu sunt bun(ă) de nimic",
+                "options_count": 4
+            },
+            {
+                "question": "Mi-aș dori să mă respect mai mult",
+                "options_count": 4
+            },
+            {
+                "question": "Mă simt uneori fără valoare",
+                "options_count": 4
+            },
+            {
+                "question": "Am o părere bună despre mine",
+                "options_count": 4
+            },
+            {
+                "question": "M-am simțit în formă și plin de energie",
+                "options_count": 6
+            },
+            {
+                "question": "M-am simțit calm(ă) și relaxat(ă)",
+                "options_count": 6
+            },
+            {
+                "question": "M-am trezit odihnit(ă) și gata de ziua nouă",
+                "options_count": 6
+            },
+            {
+                "question": "Zilnic m-am bucurat de lucrurile pe care le-am făcut",
+                "options_count": 6
+            },
+            {
+                "question": "M-am simțit bine în pielea mea",
+                "options_count": 6
+            }
+        ]
+    },
+    {
+        "form_id": "form_2",
+        "form_name": "Chestionar clinic compus – evaluarea calității vieții la pacienți cronici",
+        "questions": [
+            {
+                "question": "Dificultăți la realizarea activităților fizice ușoare",
+                "options_count": 4
+            },
+            {
+                "question": "Stare generală de oboseală",
+                "options_count": 4
+            },
+            {
+                "question": "Lipsa poftei de mâncare",
+                "options_count": 4
+            },
+            {
+                "question": "Te-ai simțit neliniștit(ă) sau tensionat(ă)?",
+                "options_count": 4
+            },
+            {
+                "question": "Ai avut probleme de concentrare?",
+                "options_count": 4
+            },
+            {
+                "question": "Dureri fizice persistente",
+                "options_count": 4
+            },
+            {
+                "question": "Mobilitate",
+                "options_count": 5
+            },
+            {
+                "question": "Îngrijire personală",
+                "options_count": 5
+            },
+            {
+                "question": "Activități uzuale",
+                "options_count": 3
+            },
+            {
+                "question": "Durere/disconfort",
+                "options_count": 5
+            },
+            {
+                "question": "Anxietate/depresie",
+                "options_count": 5
+            },
+            {
+                "question": "M-am simțit epuizat(ă)",
+                "options_count": 5
+            },
+            {
+                "question": "Mi-a fost greu să îndeplinesc activități zilnice",
+                "options_count": 5
+            },
+            {
+                "question": "Oboseala m-a împiedicat să lucrez",
+                "options_count": 5
+            },
+            {
+                "question": "Am avut energie suficientă",
+                "options_count": 5
+            },
+            {
+                "question": "Mi-a fost greu să mă concentrez din cauza oboselii",
+                "options_count": 5
+            },
+            {
+                "question": "În general, cum ați evalua starea dvs. de sănătate?",
+                "options_count": 5
+            },
+            {
+                "question": "Comparativ cu anul trecut, starea dvs. de sănătate este:",
+                "options_count": 3
+            }
+        ]
+    },
+    {
+        "form_id": "form_3",
+        "form_name": "Chestionar pentru screening pre-consult online",
+        "questions": [
+            {
+                "question": "Nervozitate, neliniște sau stare de tensiune",
+                "options_count": 4
+            },
+            {
+                "question": "Incapacitatea de a controla îngrijorările",
+                "options_count": 4
+            },
+            {
+                "question": "Stare de tristețe, deprimare sau lipsă de speranță",
+                "options_count": 4
+            },
+            {
+                "question": "Pierderea interesului sau plăcerii în activitățile zilnice",
+                "options_count": 4
+            },
+            {
+                "question": "În general, cum apreciați starea dvs. de sănătate?",
+                "options_count": 5
+            },
+            {
+                "question": "Ați avut limitări în activitățile zilnice din cauza sănătății fizice?",
+                "options_count": 5
+            },
+            {
+                "question": "Ați avut dureri care v-au împiedicat activitățile curente?",
+                "options_count": 5
+            },
+            {
+                "question": "Ați avut probleme în a vă concentra sau gândi clar?",
+                "options_count": 5
+            },
+            {
+                "question": "Ați fost capabil(ă) să desfășurați activități obișnuite (mers, spălat, îmbrăcat)?",
+                "options_count": 4
+            },
+            {
+                "question": "În ultimele 4 săptămâni, în ce măsură sănătatea v-a afectat activitățile sociale?",
+                "options_count": 4
+            },
+            {
+                "question": "Cât de mulțumit(ă) sunteți de starea dvs. generală de sănătate?",
+                "options_count": 5
+            },
+            {
+                "question": "Cât de satisfăcut(ă) sunteți de sprijinul primit de la cei apropiați?",
+                "options_count": 5
+            },
+            {
+                "question": "Cum evaluați capacitatea dvs. de a vă gestiona problemele zilnice?",
+                "options_count": 5
+            },
+            {
+                "question": "În ce măsură considerați că viața dvs. are sens?",
+                "options_count": 5
+            }
+        ]
+    }
+]

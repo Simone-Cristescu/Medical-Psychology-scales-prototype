@@ -1,0 +1,33 @@
+.survey-fill-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.user-info input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+}
+
+.question-block {
+  margin-top: 20px;
+  padding: 12px;
+  border-bottom: 1px solid #ccc;
+}
+
+.scale-options label {
+  margin-right: 15px;
+}
+
+button[type="submit"] {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}

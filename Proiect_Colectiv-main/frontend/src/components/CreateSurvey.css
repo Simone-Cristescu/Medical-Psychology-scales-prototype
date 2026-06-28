@@ -1,0 +1,110 @@
+.create-survey-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 24px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.05);
+  font-family: Arial, sans-serif;
+}
+
+.create-survey-container h2 {
+  margin-bottom: 20px;
+}
+
+.create-survey-container label {
+  font-weight: bold;
+  display: block;
+  margin-top: 15px;
+}
+
+.create-survey-container input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Lists for available and selected scales */
+.available-scales,
+.selected-scales {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+}
+
+/* List item base styles */
+.available-scales li,
+.selected-scales li {
+  position: relative;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+/* Remove button in top-right corner */
+.remove-btn-corner {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  padding: 4px 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.remove-btn-corner:hover {
+  background-color: #c0392b;
+}
+
+/* Buttons inside available scale list */
+.available-scales button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.available-scales button:hover {
+  background-color: #2980b9;
+}
+
+/* Submit button */
+button[type="submit"] {
+  margin-top: 25px;
+  background-color: #2ecc71;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background-color: #27ae60;
+}
+
+/* Question preview list */
+.question-preview-list {
+  list-style-type: disc;
+  margin-left: 20px;
+  margin-top: 8px;
+}
+
+/* Error message */
+.error {
+  color: red;
+  margin-top: 10px;
+  font-weight: bold;
+}
